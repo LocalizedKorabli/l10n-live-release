@@ -23,6 +23,8 @@ jobs:
             artifact_name: "l10n-de-live"
           - prefix: "JA"
             artifact_name: "l10n-ja-live"
+          - prefix: "KO"
+            artifact_name: "l10n-ko-live"
 
     steps:
       - name: Checkout repository

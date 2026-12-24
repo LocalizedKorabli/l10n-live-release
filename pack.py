@@ -14,7 +14,8 @@ langs = [
     'es',
     'zh',
     'cht',
-    'ja'
+    'ja',
+    'ko'
 ]
 
 iscc_path = r'C:\Program Files (x86)\Inno Setup 6\ISCC.exe'
@@ -31,7 +32,8 @@ lang_base_paths = {
     'es': r'C:\Users\HoloI\Documents\dev\lesta\l10n\es-live',
     'zh': r'C:\Users\HoloI\Documents\dev\lesta\l10n\zh-live',
     'cht': r'C:\Users\HoloI\Documents\dev\lesta\l10n\cht-live',
-    'ja': r'C:\Users\HoloI\Documents\dev\lesta\l10n\ja-live'
+    'ja': r'C:\Users\HoloI\Documents\dev\lesta\l10n\ja-live',
+    'ko': r'C:\Users\HoloI\Documents\dev\lesta\l10n\ko-live'
 }
 
 installer_name_pattern = {
@@ -40,7 +42,8 @@ installer_name_pattern = {
     'es': '[ES]LK-Español-Localización-Live-$game_version$-$l10n_version$.exe',
     'zh': '[CHS]澪刻汉化离线包-正式服$game_version$-$l10n_version$.exe',
     'cht': '[CHT]澪刻繁體中文化離綫包-正式服$game_version$-$l10n_version$.exe',
-    'ja': '[JA]澪刻・日本語化-Live-$game_version$-$l10n_version$.exe'
+    'ja': '[JA]澪刻・日本語化-Live-$game_version$-$l10n_version$.exe',
+    'ko': '[KO]LK-Korean-L10n-Live-$game_version$-$l10n_version$.exe'
 }
 
 def should_skip(path: Path, patterns: List[str]) -> bool:
